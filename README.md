@@ -2,9 +2,11 @@
 
 一个地铁线路图风格的 AI 学习导航站，由 **Token Pi** 维护。站点只推荐并外链到经过筛选的权威网站、代码仓库和书籍，自身不托管教程正文。
 
-- 在线地址：<https://token-pi.github.io/ai-roadmap/>
+- 在线地址：<https://ai-roadmap.token-pi.workers.dev>
 
 ## 本地预览
+
+线上站点部署在 https://ai-roadmap.token-pi.workers.dev （站点根路径，没有 /ai-roadmap/ 前缀）。本地预览仍按下面的子路径启动，以便相对资源路径一致。
 
 站点线上部署在 `/ai-roadmap/` 子路径下，请在仓库的父目录（例如 `deploy` 目录）启动静态文件服务，以确保子路径与相对资源路径一致：
 
